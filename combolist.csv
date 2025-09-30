@@ -1,0 +1,32 @@
+starter,button,route,note
+light,2LP,"2LP > 2LP > (2LP, 5LK >) 236HP",4f starter. 4-hit light confirm
+light,5LP,5LP~LP > 236HP,5f starter. Target combo into a knockdown.
+light,2LK,2LK > 2LP > 2LP > 236HP,5f low starter into a knockdown.
+light,2LP,"CH.2LP/5LP/5LK, 5MP > 236MP/236HP",Counter-hit light starter. 5MP can hit at ranges where another 2LP could have whiffed.
+medium,5MK,"5MK, 5MP > 236HP","Decent range starter, though 5MP can easily whiff at further ranges."
+medium,2MP,2MP > 214LP~6P,"Frame traps for each of the hits, and combos on hit."
+medium,5MP,5MP > 214LP~6P,"Frame traps for each of the hits, and combos on hit. Good tool for making opponents respect A.K.I.'s 5MP."
+medium,2MP,"2MP > DRC 5MK, 5HK > 2PP~K, 2LP > 2LP > 236HP",2MP: 8f starter with a better range. Drive gauge used to extend combo into a knockdown. 
+medium,5MP,"5MP > DRC 5MK, 5HK > 2PP~K, 2LP > 2LP > 236HP",5MP: 6f starter with an okay range. Drive gauge used to extend combo into a knockdown. 
+medium,2MP,"2MP > 236PP, 2LP > 2LP > 2LP > 236HP!",Routing into OD Serpent Lash and Toxic Blossom.
+medium,5MP,"CH.5MP, 2LP > 2LP > 236HP",6f counter-hit starter into a knockdown. Plenty of time to hit confirm.
+medium,2MP,"CH.2MP > 2PP~K, 2LP > 2LP > 236HP",Best used as a sure punish after a blockstring.
+medium,5MP,"CH.5MP > 2PP~K, 2LP > 2LP > 236HP",5MP: another 6f counter-hit starter. Best used as a sure punish after a blockstring. 
+medium,2MK,"PC.2MK, 2MP > 236HP",Whiff punish into a H lash knockdown. Connects well at further ranges.
+medium,5MK,"PC.5MK, 2HP",Convert whiff punish with 5MK into a knockdown.
+heavy,5HK,"5HK > 2PP~K, 2LP > 2LP > 236HP",A.K.I.'s BnB.
+heavy,5HK,5HK > 214LP~6P,Similar to her 5MP route.
+heavy,6HP,"CH.6HP, 5LK > 236LP",Far range counter-hit combo. Only 236LP works at far ranges.
+heavy,6HK,"CH.6HK, 5MP > 236HP",-
+drive_rush,5MK,"DR 5MK, 5HK > 2PP~K, 2LP > 2LP > 236HP",Drive rush 5MK into BnB.
+drive_rush,5MK,"DR 5MK, 5MP > 236HP",5MK: 7f low starter that has a decent range. Will whiff at further ranges.
+drive_rush,2MK,"DR 2MK, 5MP > 236HP",5f low starter with a slightly worse range.
+drive_rush,3MK,"DR 3MP, 5MP > 236HP",24f overhead option. Decent mix option.
+drive_rush,6HK,"DR 6HK, 5MP > 236HP","A bit slow, but a good approach option. Very plus on block, and plenty of time to confirm."
+drive_rush,6HK,"CH.DR 6HK, 5HK > 2PP~K, 2LP > 2LP > 236HP","Counter-hit route, leads to more damage and corner carry"
+drive_impact,DI,"PC DI, 5HK > 2PP~K, 2LP > 2LP, 5LK > 236HP",This is the same combo as the 5HK combo.
+drive_impact,DI,"PC DI, j.HP, PDR 5HK > 2PP~P",This route gives more corner carry while sacrificing a tiny bit of damage.
+drive_impact,DI,"DI, 5HK > 214HP, PDR 5HK > 2PP~P","Wallsplat. From 2PP~P, it is possible to extend further into a super, or DR 2HK > super for extra damage."
+drive_impact,DI,"DI, 5HK > 236PP!, PDR 5HK > 214KK, 236LP!, 214PP~6P > SA2/SA3",Wallsplat. Cash out route when the opponent is poisoned. 
+stun,214MP,"214MP, j.HP, 5HK > 236MP!, 5HK > 2PP~K, 236LP!",Meterless route that gives a +50 knockdown for A.K.I. if performed correctly. 
+stun,214MP,"214MP, j.HP, 5HK > 236MP!, 5HK > 236PP!, 214HP, PDR 5HK > 2PP~K, Super",3 Drive Bars route that leads specifically to super for the extra damage. Good for closing out rounds. Delay the 214HP for consistency. 
